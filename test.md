@@ -30,5 +30,25 @@ Type: `object`
 		 - Type: `object`
 		 - <i id="/properties/Properties/items">path: #/properties/Properties/items</i>
 		 - **_Properties_**
+# minLength
+
+Type: `object`
+
+<i id="">path: #</i>
+
+**_Properties_**
+
+ - <b id="#/properties/Property">Property</b>
+	 - ### Property
+	 - Type: `string`
+	 - <i id="/properties/Property">path: #/properties/Property</i>
+	 - The value is restricted to the following: 
+		 1. _"minLength"_
+ - <b id="#/properties/Value">Value</b>
+	 - ### Value
+	 - Type: `integer`
+	 - <i id="/properties/Value">path: #/properties/Value</i>
+
+_Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
 
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
