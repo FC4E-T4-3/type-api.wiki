@@ -34,6 +34,10 @@ Type: `object`
 
 Type: `object`
 
+# minLength
+
+Type: `object`
+
 <i id="">path: #</i>
 
 **_Properties_**
@@ -50,5 +54,4 @@ Type: `object`
 	 - <i id="/properties/Value">path: #/properties/Value</i>
 
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
-
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
