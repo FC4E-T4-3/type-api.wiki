@@ -143,11 +143,11 @@ Type: `object`
 	 - Type: `string`
 	 - <i id="/properties/ExpectedUse">path: #/properties/ExpectedUse</i>
 	 - String format must be a "textarea"
-	 - Length:  &le; 1024
+	 - Length:  &le; 1024<i> 
  - <b id="#/properties/TypeSchema">TypeSchema</b>
 	 - ### Properties
 	 - <i id="/properties/TypeSchema">path: #/properties/TypeSchema</i>
-         - anyOf
-         - Text
+         - String format must be a "textarea"
+	 - Length:  &le; 1024<i> 
  
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
