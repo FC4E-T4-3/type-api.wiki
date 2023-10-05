@@ -1,0 +1,154 @@
+Type: `object`
+
+<i id="">path: #</i>
+
+**_Properties_**
+
+ - <b id="#/properties/identifier">identifier</b>
+	 - Type: `string`
+	 - <i id="/properties/identifier">path: #/properties/identifier</i>
+ - <b id="#/properties/name">name</b>
+	 - ### Type Name
+	 - _please use printable ascii characters without blank_
+	 - Type: `string`
+	 - <i id="/properties/name">path: #/properties/name</i>
+	 - The value must match this pattern: `^([!-~])+$`
+	 - Length:  &le; 128
+ - <b id="#/properties/provenance">provenance</b>
+	 - ### Provenance
+	 - Type: `object`
+	 - <i id="/properties/provenance">path: #/properties/provenance</i>
+	 - **_Properties_**
+		 - <b id="#/properties/provenance/properties/contributors">contributors</b>
+			 - ##### Contributors of this Record
+			 - Type: `array`
+			 - <i id="/properties/provenance/properties/contributors">path: #/properties/provenance/properties/contributors</i>
+				 - **_Items_**
+				 - ##### Contributor
+				 - Type: `object`
+				 - <i id="/properties/provenance/properties/contributors/items">path: #/properties/provenance/properties/contributors/items</i>
+				 - **_Properties_**
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/identifiedUsing">identifiedUsing</b> `required`
+						 - ##### Identified Using
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/identifiedUsing">path: #/properties/provenance/properties/contributors/items/properties/identifiedUsing</i>
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/name">name</b> `required`
+						 - ##### Name
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/name">path: #/properties/provenance/properties/contributors/items/properties/name</i>
+						 - Length:  &le; 2048
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/details">details</b>
+						 - ##### Details
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/details">path: #/properties/provenance/properties/contributors/items/properties/details</i>
+						 - String format must be a "textarea"
+						 - Length:  &le; 1024
+		 - <b id="#/properties/provenance/properties/creationDate">creationDate</b>
+			 - ##### Creation Date
+			 - Type: `string`
+			 - <i id="/properties/provenance/properties/creationDate">path: #/properties/provenance/properties/creationDate</i>
+			 - String format must be a "datetime"
+		 - <b id="#/properties/provenance/properties/lastModificationDate">lastModificationDate</b>
+			 - ##### Last Modification Date
+			 - Type: `string`
+			 - <i id="/properties/provenance/properties/lastModificationDate">path: #/properties/provenance/properties/lastModificationDate</i>
+			 - String format must be a "datetime"
+		 - <b id="#/properties/provenance/properties/W3C PROV">W3C PROV</b>
+			 - ##### W3C Provenance
+			 - _The W3C defines some attributes that can link digital entities to others, via different kinds of relationships. Please use handle PID's if possible._
+			 - Type: `array`
+			 - <i id="/properties/provenance/properties/W3C PROV">path: #/properties/provenance/properties/W3C PROV</i>
+			 - Item Count: between 1 and 1
+				 - **_Items_**
+				 - Type: `object`
+				 - <i id="/properties/provenance/properties/W3C PROV/items">path: #/properties/provenance/properties/W3C PROV/items</i>
+				 - **_Properties_**
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom">wasDerivedFrom</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom">path: #/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/specializationOf">specializationOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/specializationOf">path: #/properties/provenance/properties/W3C PROV/items/properties/specializationOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/specializationOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/specializationOf/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf">wasRevisionOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf">path: #/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource">hadPrimarySource</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource">path: #/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource/items">path: #/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom">wasQuotedFrom</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom">path: #/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/alternateOf">alternateOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/alternateOf">path: #/properties/provenance/properties/W3C PROV/items/properties/alternateOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/alternateOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/alternateOf/items</i>
+ - <b id="#/properties/unitDescription">unitDescription</b>
+	 - ### Unit
+	 - Type: `object`
+	 - <i id="/properties/unitDescription">path: #/properties/unitDescription</i>
+	 - **_Properties_**
+		 - <b id="#/properties/unitDescription/properties/Name">Name</b>
+			 - ##### Name
+			 - _Name of the Unit_
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Name">path: #/properties/unitDescription/properties/Name</i>
+		 - <b id="#/properties/unitDescription/properties/Symbol">Symbol</b>
+			 - ##### Unit Symbol
+			 - _Symbol to describe the unit. A prefix symbol attached to a unit symbol (e.g. 'km', 'cm') constitutes a new inseparable unit symbol._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Symbol">path: #/properties/unitDescription/properties/Symbol</i>
+		 - <b id="#/properties/unitDescription/properties/Quantity">Quantity</b>
+			 - ##### Quantity
+			 - _The physical quanitity measured using the unit._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Quantity">path: #/properties/unitDescription/properties/Quantity</i>
+		 - <b id="#/properties/unitDescription/properties/Dimension Symbol">Dimension Symbol</b>
+			 - ##### Dimension Symbol
+			 - _The dimensional symbol used for the physical quantity._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Dimension Symbol">path: #/properties/unitDescription/properties/Dimension Symbol</i>
+		 - <b id="#/properties/unitDescription/properties/TypicalSymbols">TypicalSymbols</b>
+			 - ##### Typical Symbols
+			 - _Other typical symbols to describe the measured quantity._
+			 - Type: `array`
+			 - <i id="/properties/unitDescription/properties/TypicalSymbols">path: #/properties/unitDescription/properties/TypicalSymbols</i>
+				 - **_Items_**
+				 - ##### Typical Symbol
+				 - Type: `string`
+				 - <i id="/properties/unitDescription/properties/TypicalSymbols/items">path: #/properties/unitDescription/properties/TypicalSymbols/items</i>
+		 - <b id="#/properties/unitDescription/properties/Context">Context</b>
+			 - ##### Context
+			 - _Context where this unit is measured or used._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Context">path: #/properties/unitDescription/properties/Context</i>
+		 - <b id="#/properties/unitDescription/properties/Definition">Definition</b>
+			 - ##### Definition
+			 - _A short definition of the unit._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Definition">path: #/properties/unitDescription/properties/Definition</i>
+			 - String format must be a "textarea"
+		 - <b id="#/properties/unitDescription/properties/Usage">Usage</b>
+			 - ##### Usage
+			 - _How the unit is used in research._
+			 - Type: `string`
+			 - <i id="/properties/unitDescription/properties/Usage">path: #/properties/unitDescription/properties/Usage</i>
+			 - String format must be a "textarea"
+
+_Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
