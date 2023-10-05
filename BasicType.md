@@ -1,11 +1,151 @@
-_Validation schema for type 'TestFloat' with the PID 'test/c3b15fdd5235746522b1'_
-
-Type: `number`
+Type: `object`
 
 <i id="">path: #</i>
 
-&#36;schema: [http://json-schema.org/draft-04/schema#](http://json-schema.org/draft-04/schema#)
+**_Properties_**
 
-Range: between 0 and 5
+ - <b id="#/properties/identifier">identifier</b>
+	 - Type: `string`
+	 - <i id="/properties/identifier">path: #/properties/identifier</i>
+ - <b id="#/properties/name">name</b> `required`
+	 - ### Type Name
+	 - _please use printable ascii characters without blank_
+	 - Type: `string`
+	 - <i id="/properties/name">path: #/properties/name</i>
+	 - The value must match this pattern: `^([!-~])+$`
+	 - Length:  &le; 256
+ - <b id="#/properties/description">description</b>
+	 - ### Description
+	 - Type: `string`
+	 - <i id="/properties/description">path: #/properties/description</i>
+	 - The value must match this pattern: `(.|
+)*`
+	 - Length:  &le; 2048
+ - <b id="#/properties/versioning">versioning</b>
+	 - ### Versioning
+	 - Type: `object`
+	 - <i id="/properties/versioning">path: #/properties/versioning</i>
+	 - **_Properties_**
+		 - <b id="#/properties/versioning/properties/version">version</b>
+			 - ##### Version
+			 - Type: `string`
+			 - <i id="/properties/versioning/properties/version">path: #/properties/versioning/properties/version</i>
+		 - <b id="#/properties/versioning/properties/previousVersion">previousVersion</b>
+			 - ##### Previous Version
+			 - <i id="/properties/versioning/properties/previousVersion">path: #/properties/versioning/properties/previousVersion</i>
+		 - <b id="#/properties/versioning/properties/nextVersion">nextVersion</b>
+			 - ##### Next Version
+			 - <i id="/properties/versioning/properties/nextVersion">path: #/properties/versioning/properties/nextVersion</i>
+ - <b id="#/properties/provenance">provenance</b>
+	 - ### Provenance
+	 - Type: `object`
+	 - <i id="/properties/provenance">path: #/properties/provenance</i>
+	 - **_Properties_**
+		 - <b id="#/properties/provenance/properties/contributors">contributors</b>
+			 - ##### Contributors of this Record
+			 - Type: `array`
+			 - <i id="/properties/provenance/properties/contributors">path: #/properties/provenance/properties/contributors</i>
+				 - **_Items_**
+				 - ##### Contributor
+				 - Type: `object`
+				 - <i id="/properties/provenance/properties/contributors/items">path: #/properties/provenance/properties/contributors/items</i>
+				 - **_Properties_**
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/identifiedUsing">identifiedUsing</b> `required`
+						 - ##### Identified Using
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/identifiedUsing">path: #/properties/provenance/properties/contributors/items/properties/identifiedUsing</i>
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/name">name</b> `required`
+						 - ##### Name
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/name">path: #/properties/provenance/properties/contributors/items/properties/name</i>
+						 - Length:  &le; 2048
+					 - <b id="#/properties/provenance/properties/contributors/items/properties/details">details</b>
+						 - ##### Details
+						 - Type: `string`
+						 - <i id="/properties/provenance/properties/contributors/items/properties/details">path: #/properties/provenance/properties/contributors/items/properties/details</i>
+						 - String format must be a "textarea"
+						 - Length:  &le; 1024
+		 - <b id="#/properties/provenance/properties/creationDate">creationDate</b>
+			 - ##### Creation Date
+			 - Type: `string`
+			 - <i id="/properties/provenance/properties/creationDate">path: #/properties/provenance/properties/creationDate</i>
+			 - String format must be a "datetime"
+		 - <b id="#/properties/provenance/properties/lastModificationDate">lastModificationDate</b>
+			 - ##### Last Modification Date
+			 - Type: `string`
+			 - <i id="/properties/provenance/properties/lastModificationDate">path: #/properties/provenance/properties/lastModificationDate</i>
+			 - String format must be a "datetime"
+		 - <b id="#/properties/provenance/properties/W3C PROV">W3C PROV</b>
+			 - ##### W3C Provenance
+			 - _The W3C defines some attributes that can link digital entities to others, via different kinds of relationships. Please use handle PID's if possible._
+			 - Type: `array`
+			 - <i id="/properties/provenance/properties/W3C PROV">path: #/properties/provenance/properties/W3C PROV</i>
+			 - Item Count: between 1 and 1
+				 - **_Items_**
+				 - Type: `object`
+				 - <i id="/properties/provenance/properties/W3C PROV/items">path: #/properties/provenance/properties/W3C PROV/items</i>
+				 - **_Properties_**
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom">wasDerivedFrom</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom">path: #/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasDerivedFrom/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/specializationOf">specializationOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/specializationOf">path: #/properties/provenance/properties/W3C PROV/items/properties/specializationOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/specializationOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/specializationOf/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf">wasRevisionOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf">path: #/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasRevisionOf/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource">hadPrimarySource</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource">path: #/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource/items">path: #/properties/provenance/properties/W3C PROV/items/properties/hadPrimarySource/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom">wasQuotedFrom</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom">path: #/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom/items">path: #/properties/provenance/properties/W3C PROV/items/properties/wasQuotedFrom/items</i>
+					 - <b id="#/properties/provenance/properties/W3C PROV/items/properties/alternateOf">alternateOf</b>
+						 - Type: `array`
+						 - <i id="/properties/provenance/properties/W3C PROV/items/properties/alternateOf">path: #/properties/provenance/properties/W3C PROV/items/properties/alternateOf</i>
+							 - **_Items_**
+							 - Type: `string`
+							 - <i id="/properties/provenance/properties/W3C PROV/items/properties/alternateOf/items">path: #/properties/provenance/properties/W3C PROV/items/properties/alternateOf/items</i>
+ - <b id="#/properties/Aliases">Aliases</b>
+	 - ### Aliases
+	 - _Provide a list of aliases as alternatives to the chosen name._
+	 - Type: `array`
+	 - <i id="/properties/Aliases">path: #/properties/Aliases</i>
+		 - **_Items_**
+		 - #### Alias
+		 - Type: `string`
+		 - <i id="/properties/Aliases/items">path: #/properties/Aliases/items</i>
+ - <b id="#/properties/MeasuredUnits">MeasuredUnits</b>
+	 - ### Measured Units
+	 - _Units that are measured using this type._
+	 - Type: `array`
+	 - <i id="/properties/MeasuredUnits">path: #/properties/MeasuredUnits</i>
+		 - **_Items_**
+		 - ####  Unit
+		 - <i id="/properties/MeasuredUnits/items">path: #/properties/MeasuredUnits/items</i>
+ - <b id="#/properties/ExpectedUse">ExpectedUse</b>
+	 - ### Expected Use
+	 - Type: `string`
+	 - <i id="/properties/ExpectedUse">path: #/properties/ExpectedUse</i>
+	 - String format must be a "textarea"
+	 - Length:  &le; 1024
+ - <b id="#/properties/TypeSchema">TypeSchema</b>
+	 - ### Properties
+	 - <i id="/properties/TypeSchema">path: #/properties/TypeSchema</i>
 
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
