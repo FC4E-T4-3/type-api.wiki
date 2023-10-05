@@ -147,6 +147,7 @@ Type: `object`
  - <b id="#/properties/TypeSchema">TypeSchema</b>
 	 - ### Properties
 	 - <i id="/properties/TypeSchema">path: #/properties/TypeSchema</i>
-         - <i> anyOf:</i>
+         - anyOf:
+         - Text
  
 _Generated with [json-schema-md-doc](https://brianwendt.github.io/json-schema-md-doc/)_
